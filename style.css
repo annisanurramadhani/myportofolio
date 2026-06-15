@@ -712,6 +712,26 @@ footer{
     .skill-card span{
         font-size:0.95rem;
     }
+
+    .contact-grid{
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .contact-card{
+        padding: 30px 20px;
+        width: 100%;
+    }
+
+    .contact-card i{
+        font-size: 2.5rem;
+    }
+
+    .contact-btn{
+        display: block;
+        width: 100%;
+        text-align: center;
+    }
 }
 
 @media (max-width:480px){
@@ -729,7 +749,7 @@ footer{
         font-size:0.9rem;
     }
 
-    phone-mockup{
+    .phone-mockup{
         width:150px;
     }
 
@@ -739,5 +759,24 @@ footer{
 
     .project-content p{
         font-size:0.9rem;
+    }
+
+    .contact-grid{
+        gap: 15px;
+    }
+
+    .contact-card{
+        padding: 25px 18px;
+        border-radius: 20px;
+    }
+
+    .contact-card p{
+        font-size: 0.95rem;
+        word-break: break-word;
+    }
+
+    .contact-btn{
+        padding: 12px;
+        font-size: 0.95rem;
     }
 }
